@@ -171,3 +171,29 @@ footer { display: grid; grid-template-columns: 1fr 1fr; gap: 2rem; align-items: 
 .hero-security{max-width:38ch;margin:.75rem 0 0;color:#eff4f7;font-size:clamp(1rem,1.3vw,1.2rem);line-height:1.45}
 
 .hero .app-strip{background:rgb(32 49 64 / 75%);padding:1rem;border:0;border-radius:0}.hero .app-strip b,.hero .app-strip small{color:#fff;text-shadow:0 1px 3px #172530}
+
+/* Start the single-column hero below the fixed navigation. */
+@media (max-width:1080px) {
+	.hero {
+		margin-top: 78px;
+		padding-top: 67px;
+		padding-bottom: 26vw;
+		background: linear-gradient(rgba(8,19,32,.52),rgba(8,19,32,.3)),
+			var(--storm) center top / auto 200% no-repeat;
+	}
+	.hero::before {
+		inset: auto 0 0;
+		aspect-ratio: 3 / 2;
+		background-size: 100% 100%;
+		mask-image: linear-gradient(to bottom,transparent,#000 45%);
+	}
+	.hero::after {
+		background-size: 100% auto;
+		mask-size: 100% auto;
+	}
+	.hero .device-stage { min-height: clamp(330px,47vw,480px); }
+}
+@media (max-width:760px) {
+	.hero { margin-top: 66px; padding-top: 54px; }
+	.hero .device-stage { min-height: clamp(260px,47vw,430px); }
+}
