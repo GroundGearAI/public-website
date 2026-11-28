@@ -35,7 +35,7 @@ function setDocumentView(view) {
 	});
 	if (demoStatus && demoDetail) {
 		demoStatus.textContent = protectedView ? 'Sensitive values replaced' : 'Original values visible';
-		demoDetail.textContent = protectedView ? 'Token mapping retained on GroundGear One' : 'Ready to protect on GroundGear One';
+		demoDetail.textContent = protectedView ? 'Token mapping retained on GearOne' : 'Ready to protect on GearOne';
 	}
 }
 
