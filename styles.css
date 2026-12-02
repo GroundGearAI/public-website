@@ -39,7 +39,7 @@ button { font: inherit; }
 .hero { position: relative; display: grid; grid-template-columns: minmax(0,.94fr) minmax(430px,1.06fr); align-items: center; min-height: 820px; padding: 145px clamp(1.4rem,5vw,6rem) 80px; overflow: hidden; background: var(--ink); color: var(--white); }
 .grid-bg { position: absolute; inset: 0; pointer-events: none; background-image: linear-gradient(rgba(255,255,255,.035) 1px,transparent 1px),linear-gradient(90deg,rgba(255,255,255,.035) 1px,transparent 1px); background-size: 52px 52px; mask-image: linear-gradient(#000,transparent 90%); }
 .hero-copy { position: relative; z-index: 2; max-width: 720px; }
-.eyebrow { display: flex; align-items: center; gap: .7rem; margin: 0 0 1.6rem; color: var(--muted); font-size: .78rem; font-weight: 750; line-height: 1.6; letter-spacing: .22em; font-variant-caps: small-caps; }
+.eyebrow { display: flex; align-items: center; gap: .7rem; margin: 0 0 1.6rem; color: var(--muted); font-size: .78rem; font-weight: 750; line-height: 1.6; letter-spacing: .22em; }
 .eyebrow > span { width: 2.2rem; height: 2px; background: var(--lime-dark); }
 .eyebrow.light, .hero .eyebrow { color: rgba(255,255,255,.55); }
 .eyebrow.light > span, .hero .eyebrow > span { background: var(--accent); }
