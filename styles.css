@@ -98,7 +98,6 @@ h1 em,.closing h2 em { color: var(--accent); font-style: normal; }
 .app-card::after { content: ""; position: absolute; right: -80px; top: -80px; width: 220px; height: 220px; border-radius: 50%; opacity: .13; }
 .redact-card::after { background: var(--orange); }.vault-card::after { background: var(--lime-dark); }.notes-card::after { background: var(--blue); }
 .card-number { align-self: flex-end; color: var(--muted); font-size: .72rem; font-weight: 750; letter-spacing: .16em; }
-.office-icons { display: flex; align-items: center; gap: .65rem; min-height: 74px; margin: 2rem 0 3rem; }
 .card-icon { display: grid; place-items: center; width: 74px; height: 74px; margin: 2rem 0 3rem; border-radius: 16px; background: var(--paper-deep); }
 .card-icon .app-glyph { width: 34px; height: 34px; }
 .card-kicker { margin: 0 0 1rem; color: var(--muted); font-size: .74rem; font-weight: 750; line-height: 1.6; letter-spacing: .2em; }
@@ -106,6 +105,9 @@ h1 em,.closing h2 em { color: var(--accent); font-style: normal; }
 .app-card > p:not(.card-kicker) { color: var(--muted); }
 .feature-list { display: grid; gap: .6rem; padding: 1.5rem 0; margin: auto 0 0; border-top: 1px solid var(--line); list-style: none; font-size: .88rem; font-weight: 650; }
 .feature-list li::before { content: "+"; margin-right: .7rem; color: var(--lime-dark); }
+.sheets-card .feature-list li { display: grid; grid-template-columns: 1.75rem 1fr; gap: .6rem; align-items: start; }
+.sheets-card .feature-list li::before { content: none; }
+.sheets-card .feature-list svg { width: 1.75rem; height: 1.75rem; }
 .feature-list mark { padding: .15rem .45rem; border-radius: 100px; background: var(--paper-deep); font-size: .66rem; font-weight: 750; letter-spacing: .1em; text-transform: uppercase; }
 .app-card > a { display: flex; justify-content: space-between; padding-top: 1.2rem; border-top: 1px solid var(--line); text-decoration: none; font-size: .73rem; font-weight: 850; }
 
