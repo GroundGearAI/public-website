@@ -63,6 +63,6 @@
     <path fill="currentColor" transform="translate(491.3000 0) scale(0.0850000 -0.0850000)" d="M54 0H187V308C184 390 226 436 306 439V567H296C239 567 211 551 176 500V554H54Z" id="path10" />
   </g>
   <g id="groundgear-tagline">
-    <text x="194" y="159" fill="currentColor" font-family="URW Gothic,Arial,sans-serif" font-size="15" font-weight="400" letter-spacing="5" id="text13">PRIVACY BOUNDARY</text>
+    <text x="194" y="159" fill="currentColor" font-family="URW Gothic,Arial,sans-serif" font-size="22.5" font-weight="400" letter-spacing="7.5" id="text13">PRIVACY BOUNDARY</text>
   </g>
 </svg>
