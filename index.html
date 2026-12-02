@@ -50,28 +50,22 @@
 		</section>
 
 		<section class="section platform" id="platform">
-			<div class="section-heading reveal"><p class="eyebrow"><span></span> Inside GroundOS</p><h2>One workspace for<br>confidential work.</h2><p>Open a client workbook in Secure Sheets, check the figures, and save your analysis to the vault. GroundOS keeps your spreadsheet, supporting documents, and interview recordings together on GearOne.</p></div>
+			<div class="section-heading reveal"><p class="eyebrow"><span></span> Inside GroundOS</p><h2>One workspace for<br>confidential work.</h2><p>Work with documents, spreadsheets, and presentations in your encrypted workspace on GearOne.</p></div>
 			<div class="app-grid">
+				<article class="app-card sheets-card reveal">
+					<div class="card-icon"><span class="app-glyph sheets-glyph"></span></div><p class="card-kicker">OFFICE TOOLS</p><h3>Create, edit, work</h3>
+					<p>Draft a report, check the numbers, and prepare the presentation offline on GearOne.</p>
+					<ul class="feature-list">
+						<li><strong>Secure Docs</strong> is your Word document editor. Check spelling and grammar as you write. Convert PDFs to editable DOCX files.</li>
+						<li id="secure-sheets" data-app="sheets"><strong>Secure Sheets</strong> opens XLSX workbooks. Summarize data with a pivot table or run regression analysis locally.</li>
+						<li id="secure-slides" data-app="slides"><strong>Secure Slides</strong> edits PowerPoint files. Revise text and reorder slides in your PPTX presentation.</li>
+					</ul>
+				</article>
 				<article class="app-card redact-card reveal" data-app="redact">
-					<div class="card-icon"><span class="app-glyph redact-glyph"></span></div><p class="card-kicker">DOCUMENT TOOLS</p><h3>Write, edit, and redact.</h3>
-					<p>Write and edit offline in the built-in DOCX word processor. Check spelling and grammar as you revise, then generate a summary or a title on the device.</p>
-					<ul class="feature-list"><li>Convert PDFs to editable DOCX files</li><li>Review sensitive details before sharing</li><li>Reversible for files Redact protected</li></ul>
+					<div class="card-icon"><span class="app-glyph redact-glyph"></span></div><p class="card-kicker">DOCUMENT PRIVACY</p><h3>Redact</h3>
+					<p>Replace names and other sensitive details with placeholders on GearOne. Review the redacted copy before you share it.</p>
+					<p>When an edited copy comes back, GearOne can restore the details using the private mapping in your vault.</p>
 					<a href="#redact-demo">View the redaction flow <span>→</span></a>
-				</article>
-				<article class="app-card sheets-card reveal" id="secure-sheets" data-app="sheets">
-					<div class="card-icon"><span class="app-glyph sheets-glyph"></span></div><p class="card-kicker">SPREADSHEETS</p><h3>Secure Sheets</h3>
-					<p>Open an XLSX budget and check actual spending against your forecast. Work offline with the figures in your GearOne vault.</p>
-					<ul class="feature-list"><li>Edit cells and calculate with formulas</li><li>Summarize spending by category with a pivot table</li><li>Build charts and run regression analysis locally</li></ul>
-				</article>
-				<article class="app-card reveal" id="secure-slides" data-app="slides">
-					<p class="card-kicker">PRESENTATIONS</p><h3>Secure Slides</h3>
-					<p>Open a PowerPoint presentation from your vault and edit its slides offline. Your changes stay in the same PPTX file.</p>
-					<ul class="feature-list"><li>Revise slide text</li><li>Reorder slides in a deck</li><li>Make slides from a Word document or a PDF with selectable text</li></ul>
-				</article>
-				<article class="app-card reveal" id="offline-translation">
-					<p class="card-kicker">LANGUAGE TOOLS</p><h3>Offline translation</h3>
-					<p>Select a passage and choose Translate to read it in another language. GearOne translates the text on the device.</p>
-					<ul class="feature-list"><li>Translate the text in a Secure Sheets cell</li><li>Translate a Word document from File Vault and keep the translated copy beside the original</li></ul>
 				</article>
 				<article class="app-card vault-card reveal" data-delay="1" id="vault" data-app="vault">
 					<div class="card-icon"><span class="app-glyph vault-glyph"></span></div><p class="card-kicker">ENCRYPTED STORAGE</p><h3>One gear, one person.</h3>
@@ -81,11 +75,10 @@
 					<ul class="feature-list"><li>Password-unlocked encrypted content</li><li>Device-local storage boundary</li><li>Available in GroundOS</li></ul>
 					<a href="#private-workspace">See the private workspace <span>→</span></a>
 				</article>
-				<article class="app-card notes-card reveal" data-delay="2" data-app="notes">
-					<div class="card-icon"><span class="app-glyph notes-glyph"></span></div><p class="card-kicker">RECORDING &amp; TRANSCRIPTION</p><h3>From conversation<br>to transcript.</h3>
-					<p>Record an interview and transcribe it on GearOne. Keep the audio and transcript together so you can return to the speaker’s own words.</p>
-					<ul class="feature-list"><li>Record audio offline</li><li>Identify speakers in the transcript</li><li>Search your files locally</li></ul>
-					<a href="#private-workspace">Explore the workspace <span>→</span></a>
+				<article class="app-card reveal" id="offline-translation">
+					<div class="card-icon"><span class="app-glyph notes-glyph"></span></div><p class="card-kicker">LANGUAGE TOOLS</p><h3>Offline translation</h3>
+					<p>Select a passage and choose Translate to read it in another language. GearOne translates the text on the device.</p>
+					<ul class="feature-list"><li>Translate the text in a Secure Sheets cell</li><li>Translate a Word document from File Vault and keep the translated copy beside the original</li></ul>
 				</article>
 			</div>
 		</section>
@@ -141,7 +134,7 @@
 				<details><summary>How do I open GroundOS in Chrome?<span>+</span></summary><p>Plug in GearOne. On a Mac, open <code>file:///Volumes/GroundGear/ChromeWebApp.html</code> in Chrome and select your gear when prompted.</p></details>
 				<details><summary>Can it restore any redacted document?<span>+</span></summary><p>No. GroundGear Redact can unredact files that it previously redacted when the corresponding private mapping remains on the device. It does not reconstruct arbitrary third-party redactions.</p></details>
 				<details><summary>What does Vault protect?<span>+</span></summary><p>Your password unlocks the encrypted originals stored on GearOne. Unplugging cuts the USB connection to the computer. Any copies you already saved on that computer remain exposed to malware there.</p></details>
-				<details><summary>Can I transcribe an interview offline?<span>+</span></summary><p>Yes. Secure Recording captures audio and transcribes it on GearOne. You can review the transcript alongside the recording.</p></details>
+				<details><summary>Can I transcribe an interview offline?<span>+</span></summary><p>Yes. Record audio offline with Secure Recording and transcribe it on GearOne. You can review the transcript alongside the recording.</p></details>
 			</div>
 		</section>
 
