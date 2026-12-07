@@ -162,8 +162,8 @@
 							<tr><th scope="row">Post-quantum key encapsulation</th><td>ML-KEM-1024 for stored file keys</td></tr>
 							<tr><th scope="row">On-device hashing and key derivation</th><td>SHA-512 and HKDF-SHA-512 for sealed storage. PBKDF2-HMAC-SHA-512 for password-based unlocking.</td></tr>
 							<tr><th scope="row">Exported backups</th><td>Password-protected AES-256 ZIP with PBKDF2-HMAC-SHA-1</td></tr>
-							<tr><th scope="row">Firmware signing</th><td>RSA-4096 for RAUC update bundles, verified against a dedicated update certificate authority</td></tr>
-							<tr><th scope="row">Offline USB connection</th><td>Direct USB access without HTTPS or a public certificate authority</td></tr>
+							<tr><th scope="row">Firmware updates</th><td>GearOne verifies update bundle signatures before installation.</td></tr>
+							<tr><th scope="row">GroundOS access</th><td>Direct USB connection with no HTTPS, RSA, or public certificate authority dependency.</td></tr>
 						</tbody>
 					</table>
 				</div>
