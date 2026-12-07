@@ -141,7 +141,7 @@
 						<p class="eyebrow"><span></span> Ready for a post-quantum world?</p>
 						<h2 id="security-title">CNSA 2.0 algorithms for on-device storage.</h2>
 						<p>GroundOS uses a FIPS 140-3 validated cryptographic module (certificate #5586) to protect data stored on GearOne.</p>
-						<p>AES-256-GCM encrypts stored data. ML-KEM-1024, a post-quantum algorithm, protects the encryption keys. The offline workspace connects directly over USB.</p>
+						<p>AES-256-GCM encrypts stored data. ML-KEM-1024, a post-quantum algorithm, protects the encryption keys. The offline workspace connects directly over USB without HTTPS.</p>
 					</div>
 					<div class="security-lattice" aria-hidden="true">
 						<span></span>
@@ -156,14 +156,17 @@
 							<tr><th scope="col">Specification</th><th scope="col">GroundOS running on GearOne</th></tr>
 						</thead>
 						<tbody>
-							<tr><th scope="row">Cryptographic module</th><td>OpenSSL FIPS Provider 3.5.9 · FIPS 140-3 Level 1 in approved mode</td></tr>
+							<tr><th scope="row">Cryptographic suite</th><td>CNSA 2.0 algorithms for on-device storage</td></tr>
+							<tr><th scope="row">Cryptographic module</th><td>FIPS 140-3 Level 1 in approved mode (OpenSSL FIPS Provider 3.5.9)</td></tr>
 							<tr><th scope="row">NIST validation certificate</th><td><a href="https://csrc.nist.gov/projects/cryptographic-module-validation-program/certificate/5586">NIST certificate #5586</a></td></tr>
-							<tr><th scope="row">On-device encryption</th><td>AES-256-GCM</td></tr>
-							<tr><th scope="row">Post-quantum key encapsulation</th><td>ML-KEM-1024 for stored file keys</td></tr>
-							<tr><th scope="row">On-device hashing and key derivation</th><td>SHA-512 and HKDF-SHA-512 for sealed storage. PBKDF2-HMAC-SHA-512 for password-based unlocking.</td></tr>
-							<tr><th scope="row">Exported backups</th><td>Password-protected AES-256 ZIP with PBKDF2-HMAC-SHA-1</td></tr>
-							<tr><th scope="row">Firmware updates</th><td>GearOne verifies update bundle signatures before installation.</td></tr>
-							<tr><th scope="row">GroundOS access</th><td>Direct USB connection with no HTTPS, RSA, or public certificate authority dependency.</td></tr>
+							<tr><th scope="row">Encryption</th><td>AES-256-GCM for on-device storage</td></tr>
+							<tr><th scope="row">Hashing</th><td>SHA-512 for on-device storage</td></tr>
+							<tr><th scope="row">Post-quantum signatures</th><td>ML-DSA-87 (validated module capability)</td></tr>
+							<tr><th scope="row">Post-quantum security category</th><td>NIST Category 5 (ML-DSA-87)</td></tr>
+							<tr><th scope="row">Firmware signing</th><td>GearOne verifies update bundle signatures before installation.</td></tr>
+							<tr><th scope="row">RSA dependency</th><td>None for direct USB access to GroundOS</td></tr>
+							<tr><th scope="row">Elliptic-curve dependency</th><td>None for direct USB access to GroundOS. Other uses are subject to full verification.</td></tr>
+							<tr><th scope="row">Public certificate authority dependency</th><td>None for direct USB access to GroundOS</td></tr>
 						</tbody>
 					</table>
 				</div>
