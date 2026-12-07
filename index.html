@@ -56,54 +56,78 @@
 					<h2 id="groundos-intro-title">Introducing GroundOS running on GearOne.</h2>
 					<p>GearOne is a pocket-sized USB‑C device that runs GroundOS, a private workspace designed to work offline on a computer, tablet, or phone. Unplug it and connect it to another compatible device, and your documents, spreadsheets, presentations, and recordings go with you. Post‑quantum cryptography protects the encryption keys for your stored files, and you can redact sensitive details before sharing a document with AI.</p>
 				</div>
-				<figure class="groundos-intro-visual reveal" data-delay="1" role="img" aria-label="Scale illustration of GearOne connected over USB-C to a 13-inch MacBook Air with GroundOS open in Chrome">
-					<svg viewBox="0 0 432 280" aria-hidden="true" focusable="false">
-						<defs>
-							<linearGradient id="groundos-lid-finish" x2="0" y2="1">
-								<stop stop-color="#b8c9dd"/><stop offset="1" stop-color="#566b87"/>
-							</linearGradient>
-							<linearGradient id="groundos-deck-finish" x2="0" y2="1">
-								<stop stop-color="#8fa5c1"/><stop offset="1" stop-color="#c8d6e8"/>
-							</linearGradient>
-							<pattern id="groundos-keyboard" width="13.5" height="5" patternUnits="userSpaceOnUse">
-								<rect width="12.2" height="3.9" rx=".8" fill="#1b2636"/>
-							</pattern>
-							<clipPath id="groundos-screen-clip"><rect x="113" y="32" width="290.1" height="160" rx="3"/></clipPath>
-							<clipPath id="groundos-device-clip"><rect x="13" y="231.7" width="57.2" height="26.96" rx="3"/></clipPath>
-						</defs>
-						<!-- One horizontal unit per millimeter. The MacBook deck and GearOne depth are projected at 15 degrees. -->
-						<ellipse cx="219" cy="265" rx="199" ry="7" fill="#050e1b" opacity=".55"/>
-						<rect x="106" y="24" width="304.1" height="176" rx="8" fill="url(#groundos-lid-finish)"/>
-						<rect x="107.8" y="25.8" width="300.5" height="174.2" rx="6.5" fill="#0b1220"/>
-						<g clip-path="url(#groundos-screen-clip)">
-							<rect x="113" y="32" width="290.1" height="160" fill="#eaf0f7"/>
-							<path d="M130 42v-4q0-3 3-3h36q3 0 3 3v4z" fill="#f8fbff"/>
-							<circle cx="118" cy="38.3" r="1.3" fill="#dd6967"/><circle cx="122.5" cy="38.3" r="1.3" fill="#dba959"/><circle cx="127" cy="38.3" r="1.3" fill="#5ba589"/>
-							<text x="136" y="40.4" font-size="5.7" fill="#1e3550">Chrome</text>
-							<rect x="113" y="42" width="290.1" height="11" fill="#f8fbff"/>
-							<path d="m121 45-2.3 2.3 2.3 2.3m-2.3-2.3h5" fill="none" stroke="#536d87" stroke-width=".8"/>
-							<rect x="129" y="43.6" width="263" height="7.5" rx="3.7" fill="#e5edf7"/>
-							<text x="134" y="49" font-size="5.3" fill="#263c57">ChromeWebApp.html</text>
-							<image href="assets/gearos-workspace.png" x="113" y="53" width="290.1" height="139" preserveAspectRatio="xMidYMin slice"/>
-						</g>
-						<path d="M242 29h32v4q0 2.5-2.5 2.5h-27q-2.5 0-2.5-2.5z" fill="#0b1220"/>
-						<circle cx="258" cy="31.4" r=".85" fill="#41536c"/>
-						<rect x="106" y="199" width="304.1" height="55.65" rx="5" fill="url(#groundos-deck-finish)"/>
-						<rect x="106" y="254.65" width="304.1" height="8.9" rx="4.45" fill="#6c829e"/>
-						<path d="M107 254.65h302.1" stroke="#c8d6e8" stroke-width=".8"/>
-						<rect x="136" y="205" width="244" height="25" rx="2" fill="#4b6079"/>
-						<rect x="139" y="206" width="238" height="22.7" rx="1.4" fill="url(#groundos-keyboard)"/>
-						<rect x="211" y="232.8" width="94" height="15.8" rx="2" fill="#b8c9dd" stroke="#8599b4" stroke-width=".65"/>
-						<path d="M70.2 245c28 0 4-35 35.8-35" fill="none" stroke="#0b1220" stroke-width="5" stroke-linecap="round"/>
-						<path d="M70.2 245c28 0 4-35 35.8-35" fill="none" stroke="#9bb5d3" stroke-width="2.5" stroke-linecap="round"/>
-						<rect x="99" y="207.3" width="10" height="5.4" rx="1.6" fill="#cfdded"/>
-						<rect x="68" y="242.5" width="10" height="5" rx="1.5" fill="#cfdded"/>
-						<rect x="13" y="231.7" width="57.2" height="26.96" rx="3" fill="#202732" stroke="#687e99" stroke-width=".7"/>
-						<g clip-path="url(#groundos-device-clip)">
-							<svg x="13" y="231.7" width="57.2" height="26.96" viewBox="97 83 1350 852" preserveAspectRatio="none">
-								<image href="assets/groundgear-one-device.png" width="1536" height="1024"/>
-							</svg>
-						</g>
+				<figure class="groundos-intro-visual reveal" data-delay="1">
+					<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 518 350" role="img" aria-labelledby="connection-title connection-desc">
+					  <title id="connection-title">GearOne connected to a MacBook Air</title>
+					  <desc id="connection-desc">An axonometric ink sketch shows the GroundOS workspace in Chrome. GearOne and the laptop share one scale. The enclosure measures 57.2 by 42.2 by 16.6 millimeters.</desc>
+					  <defs>
+					    <pattern id="hatch" width="4" height="4" patternUnits="userSpaceOnUse">
+					      <path d="m-1 1 2-2m-1 5 4-4m-1 5 2-2" fill="none" stroke="#456260" stroke-width=".6"/>
+					    </pattern>
+					    <pattern id="keys" width="17" height="18" patternUnits="userSpaceOnUse">
+					      <rect x="1" y="1" width="14.5" height="15" rx="2" fill="#e8e7db" stroke="#435652" stroke-width="1"/>
+					    </pattern>
+					  </defs>
+					  <rect width="518" height="350" rx="16" fill="#f6f2e7"/>
+					  <!-- One parallel projection for both objects. Each local coordinate is a millimeter.
+					       World axes on paper: width (.927,.146), depth (.375,-.362), height (0,-.921). -->
+					  <g stroke="#263f3c" stroke-width="1.45" stroke-linejoin="round" stroke-linecap="round">
+					    <!-- The display leans back 12 degrees from vertical around the rear deck edge. -->
+					    <g transform="matrix(.927 .146 -.078 .976 206.7 20.7)">
+					      <rect width="304.1" height="180" rx="6" fill="#dddccc"/>
+					      <rect x="5" y="5" width="294" height="167" rx="3" fill="#fffdf5"/>
+					      <g font-family="Arial, sans-serif" stroke="none" fill="#263f3c">
+					        <circle cx="12" cy="12" r="1.4"/><circle cx="17" cy="12" r="1.4"/><circle cx="22" cy="12" r="1.4"/>
+					        <path d="M27 18l3-10h69l4 10m-97 0h292" fill="none" stroke="#526862"/>
+					        <text x="37" y="15" font-size="6.8">GroundOS · Chrome</text>
+					        <rect x="14" y="21" width="276" height="10" rx="5" fill="#e4e9de"/>
+					        <text x="23" y="28" font-size="6.6">ChromeWebApp.html</text>
+					        <path d="M6 35h292" stroke="#526862"/>
+					        <text x="21" y="61" font-size="17" font-weight="bold">GroundOS</text>
+					        <text x="22" y="75" font-size="8">Private workspace</text>
+					        <g fill="#e8eee2" stroke="#597369" stroke-width=".8">
+					          <rect x="21" y="85" width="122" height="31" rx="3"/><rect x="151" y="85" width="126" height="31" rx="3"/>
+					          <rect x="21" y="123" width="122" height="31" rx="3"/><rect x="151" y="123" width="126" height="31" rx="3"/>
+					        </g>
+					        <g fill="none" stroke="#355951" stroke-width="1.4">
+					          <path d="M32 93h9l4 4v11H32zm8 0v5h5m-10 3h7m-7 3h7"/>
+					          <path d="M162 94h15v13h-15zm0 4h15m-15 4h15m-9-4v9"/>
+					          <path d="M32 131h15v10H32zm7 10v4m-4 0h9"/>
+					          <path d="M162 139v-3m3 6v-10m4 13v-16m4 13v-10m4 7v-4"/>
+					        </g>
+					        <g font-size="9"><text x="52" y="104">Documents</text><text x="183" y="104">Secure Sheets</text>
+					          <text x="52" y="142">Presentations</text><text x="183" y="142">Recordings</text></g>
+					      </g>
+					    </g>
+					    <!-- Front-left top corner is (112,274). Both visible deck edges end on the same hinge line. -->
+					    <path d="M112 274l281.9 44.4v5.5L112 279.5z" fill="#d6d9ca"/>
+					    <path d="M112 274l80.6-77.8v5.5L112 279.5z" fill="url(#hatch)"/>
+					    <g transform="matrix(.927 .146 -.375 .362 192.625 196.17)">
+					      <rect width="304.1" height="215" fill="#f2efe3"/>
+					      <rect x="16" y="19" width="272" height="90" rx="3" fill="url(#keys)"/>
+					      <rect x="77" y="93" width="108" height="13" rx="2" fill="#edece0" stroke-width=".8"/>
+					      <rect x="93" y="122" width="118" height="80" rx="4" fill="none" stroke="#87978c"/>
+					    </g>
+					    <!-- Cable enters the GearOne end face halfway up its 16.6 mm height. -->
+					    <path d="M57 247C28 242 18 224 36 211C69 187 128 201 172 218" fill="none" stroke-width="4.8"/>
+					    <path d="M57 247C28 242 18 224 36 211C69 187 128 201 172 218" fill="none" stroke="#eae6d7" stroke-width="2"/>
+					    <path d="m165 215 8 2.3-1 3.6-8-2.4z" fill="#819589"/>
+					    <!-- GearOne top front-left (49,247), with full-height front and end faces. -->
+					    <path d="M49 247l53.02 8.35v15.29L49 262.29z" fill="#8eaaa0"/>
+					    <path d="M49 247l15.825-15.28v15.29L49 262.29z" fill="#b7c4b4"/>
+					    <path d="M49 247l15.825-15.28v15.29L49 262.29z" fill="url(#hatch)"/>
+					    <g transform="matrix(.927 .146 .375 -.362 49 247)">
+					      <rect width="57.2" height="42.2" rx="1.4" fill="#dee5d7"/>
+					      <g fill="#455f55" stroke="none"><circle cx="4" cy="4" r="1.3"/><circle cx="53" cy="4" r="1.3"/><circle cx="4" cy="38" r="1.3"/><circle cx="53" cy="38" r="1.3"/></g>
+					      <rect x="18" y="12" width="26" height="18" rx="1.5" fill="#3e5851"/>
+					      <circle cx="10" cy="21" r="3.4" fill="none"/>
+					      <path d="M23 22h16m-14-4h12" stroke="#e7ede1"/>
+					    </g>
+					    <path d="m50 244.5 7.2 1.2-1.4 4-7.4-1.4z" fill="#718c81"/>
+					    <path d="m78 267-10 16H26" fill="none" stroke="#76867c" stroke-width=".9"/>
+					  </g>
+					  <g fill="#314a45" font-family="monospace"><text x="25" y="298" font-size="11" font-weight="bold">GearOne</text>
+					    <text x="25" y="312" font-size="8.5">57.2 × 42.2 × 16.6 mm</text></g>
 					</svg>
 				</figure>
 			</div>
