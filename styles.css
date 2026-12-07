@@ -113,6 +113,7 @@ h1 em,.closing h2 em { color: var(--accent); font-style: normal; }
 	text-wrap: balance;
 }
 .groundos-intro-copy p { max-width: 54ch; margin: 0; color: var(--muted); }
+.groundos-intro-copy p + p { margin-block-start: 1em; }
 .groundos-intro-visual {
 	margin: 0;
 	overflow: hidden;
