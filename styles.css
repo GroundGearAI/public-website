@@ -119,7 +119,7 @@ h1 em,.closing h2 em { color: var(--accent); font-style: normal; }
 	border-radius: 1.4rem;
 	background: #f6f2e7;
 }
-.groundos-intro-visual svg { display: block; width: 100%; height: auto; }
+.groundos-intro-visual img { display: block; width: 100%; height: auto; }
 @media (max-width: 850px) {
 	.groundos-intro-layout { grid-template-columns: minmax(0, 1fr); }
 	.groundos-intro-visual { width: 100%; max-width: 36rem; }
