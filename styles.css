@@ -93,6 +93,32 @@ h1 em,.closing h2 em { color: var(--accent); font-style: normal; }
 .section-heading h2,.demo-copy h2,.privacy-intro h2,.workspace-copy h2,.connection h2 { margin: 0; font-size: clamp(2.4rem,3.8vw,4rem); }
 .section-heading > p:last-child { max-width: 560px; margin: 0; color: var(--muted); }
 
+.security { background: var(--paper-deep); }
+.security .section-heading { margin-bottom: clamp(2rem, 4vw, 4rem); }
+.security-table {
+	border: 1px solid var(--line);
+	border-radius: 1.4rem;
+	background: var(--white);
+}
+.security-table table { width: 100%; border-collapse: collapse; }
+.security-table caption {
+	padding: clamp(.9rem, 3vw, 2rem);
+	font-size: clamp(1.25rem, 2.2vw, 1.8rem);
+	font-weight: 750;
+	text-align: left;
+}
+.security-table th, .security-table td {
+	padding: .8rem clamp(.75rem, 3vw, 2rem);
+	border-top: 1px solid var(--line);
+	text-align: left;
+	vertical-align: top;
+	overflow-wrap: anywhere;
+}
+.security-table th:first-child { width: 40%; }
+.security-table thead { background: var(--paper); }
+.security-table td { color: var(--muted); }
+.security-table a { color: var(--accent-deep); }
+
 .app-grid { display: grid; grid-template-columns: repeat(2,minmax(0,1fr)); gap: 1rem; }
 .app-card { position: relative; display: flex; flex-direction: column; min-height: 0; padding: 2rem; overflow: hidden; border: 1px solid var(--line); border-radius: 1.4rem; background: var(--white); }
 .app-card::after { content: ""; position: absolute; right: -80px; top: -80px; width: 220px; height: 220px; border-radius: 50%; background: var(--accent); opacity: .13; pointer-events: none; }
