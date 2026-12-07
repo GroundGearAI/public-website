@@ -114,24 +114,12 @@ h1 em,.closing h2 em { color: var(--accent); font-style: normal; }
 }
 .groundos-intro-copy p { max-width: 54ch; margin: 0; color: var(--muted); }
 .groundos-intro-visual {
-	position: relative;
 	margin: 0;
-	aspect-ratio: 16 / 10;
 	overflow: hidden;
 	border-radius: 1.4rem;
 	background: radial-gradient(ellipse at 60% 5%, #244878, var(--ink) 78%);
 }
-.groundos-intro-monitor, .groundos-intro-tablet {
-	position: absolute;
-	border: clamp(3px, .55vw, 7px) solid #17263c;
-	border-radius: .65rem;
-	background: var(--ink);
-	box-shadow: 0 16px 32px rgba(3, 12, 28, .45);
-}
-.groundos-intro-monitor { top: 11%; left: 8%; width: 74%; }
-.groundos-intro-tablet { right: 7%; bottom: 12%; width: 43%; }
-.groundos-intro-monitor img, .groundos-intro-tablet img { display: block; width: 100%; height: auto; border-radius: .28rem; }
-.groundos-intro-gear { position: absolute; bottom: 2%; left: 7%; width: 36%; height: auto; }
+.groundos-intro-visual svg { display: block; width: 100%; height: auto; }
 @media (max-width: 850px) {
 	.groundos-intro-layout { grid-template-columns: minmax(0, 1fr); }
 	.groundos-intro-visual { width: 100%; max-width: 36rem; }
