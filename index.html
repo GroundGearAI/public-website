@@ -135,28 +135,38 @@
 		</section>
 
 		<section class="section security" id="security-credentials" aria-labelledby="security-title">
-			<div class="section-heading reveal">
-				<p class="eyebrow"><span></span> Ready for a post-quantum world?</p>
-				<h2 id="security-title">CNSA 2.0 algorithms for on-device storage.</h2>
-				<p>GearOne uses a FIPS 140-3 validated cryptographic module (certificate #5586) to protect on-device storage. It uses AES-256-GCM to encrypt stored data and ML-KEM-1024, a post-quantum algorithm, to protect the encryption keys. The offline workspace connects directly over USB.</p>
-			</div>
-			<div class="security-table reveal">
-				<table>
-					<caption>Security credentials</caption>
-					<thead>
-						<tr><th scope="col">Specification</th><th scope="col">GearOne</th></tr>
-					</thead>
-					<tbody>
-						<tr><th scope="row">Cryptographic module</th><td>OpenSSL FIPS Provider 3.5.9 · FIPS 140-3 Level 1 in approved mode</td></tr>
-						<tr><th scope="row">NIST validation certificate</th><td><a href="https://csrc.nist.gov/projects/cryptographic-module-validation-program/certificate/5586">NIST certificate #5586</a></td></tr>
-						<tr><th scope="row">On-device encryption</th><td>AES-256-GCM</td></tr>
-						<tr><th scope="row">Post-quantum key encapsulation</th><td>ML-KEM-1024 for stored file keys</td></tr>
-						<tr><th scope="row">On-device hashing and key derivation</th><td>SHA-512 and HKDF-SHA-512 for sealed storage. PBKDF2-HMAC-SHA-512 for password-based unlocking.</td></tr>
-						<tr><th scope="row">Exported backups</th><td>Password-protected AES-256 ZIP with PBKDF2-HMAC-SHA-1</td></tr>
-						<tr><th scope="row">Firmware signing</th><td>RSA-4096 for RAUC update bundles, verified against a dedicated update certificate authority</td></tr>
-						<tr><th scope="row">Offline USB connection</th><td>Direct USB access without HTTPS or a public certificate authority</td></tr>
-					</tbody>
-				</table>
+			<div class="security-inner">
+				<div class="security-intro reveal">
+					<div class="security-copy">
+						<p class="eyebrow"><span></span> Ready for a post-quantum world?</p>
+						<h2 id="security-title">CNSA 2.0 algorithms for on-device storage.</h2>
+						<p>GroundOS uses a FIPS 140-3 validated cryptographic module (certificate #5586) to protect data stored on GearOne.</p>
+						<p>AES-256-GCM encrypts stored data. ML-KEM-1024, a post-quantum algorithm, protects the encryption keys. The offline workspace connects directly over USB.</p>
+					</div>
+					<div class="security-lattice" aria-hidden="true">
+						<span></span>
+						<span></span>
+						<span></span>
+					</div>
+				</div>
+				<div class="security-table reveal">
+					<table>
+						<caption>Security credentials</caption>
+						<thead>
+							<tr><th scope="col">Specification</th><th scope="col">GroundOS running on GearOne</th></tr>
+						</thead>
+						<tbody>
+							<tr><th scope="row">Cryptographic module</th><td>OpenSSL FIPS Provider 3.5.9 · FIPS 140-3 Level 1 in approved mode</td></tr>
+							<tr><th scope="row">NIST validation certificate</th><td><a href="https://csrc.nist.gov/projects/cryptographic-module-validation-program/certificate/5586">NIST certificate #5586</a></td></tr>
+							<tr><th scope="row">On-device encryption</th><td>AES-256-GCM</td></tr>
+							<tr><th scope="row">Post-quantum key encapsulation</th><td>ML-KEM-1024 for stored file keys</td></tr>
+							<tr><th scope="row">On-device hashing and key derivation</th><td>SHA-512 and HKDF-SHA-512 for sealed storage. PBKDF2-HMAC-SHA-512 for password-based unlocking.</td></tr>
+							<tr><th scope="row">Exported backups</th><td>Password-protected AES-256 ZIP with PBKDF2-HMAC-SHA-1</td></tr>
+							<tr><th scope="row">Firmware signing</th><td>RSA-4096 for RAUC update bundles, verified against a dedicated update certificate authority</td></tr>
+							<tr><th scope="row">Offline USB connection</th><td>Direct USB access without HTTPS or a public certificate authority</td></tr>
+						</tbody>
+					</table>
+				</div>
 			</div>
 		</section>
 
