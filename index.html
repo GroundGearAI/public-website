@@ -101,6 +101,15 @@
 					<p>When an edited copy comes back, GearOne can restore the details using the private mapping in your vault.</p>
 					<a href="#redact-demo">View the redaction flow <span>→</span></a>
 				</article>
+				<article class="app-card reveal" id="secure-messages">
+					<svg class="card-icon" viewBox="0 0 48 48" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="2.3" stroke-linejoin="round">
+						<rect x="4" y="10" width="40" height="28" rx="4"/><path d="m6 13 18 14 18-14"/>
+					</svg>
+					<p class="card-kicker">PRIVATE CORRESPONDENCE</p><h3>Secure Messages</h3>
+					<p><strong>Send a private note or file through the email you already use.</strong></p>
+					<p>You and your recipient each need a GearOne. Exchange public contact cards once, then compare the 20-character codes aloud on a call or in person.</p>
+					<p>Write a note, attach any files, and let GearOne encrypt and sign the package. Paste the encrypted text into an email or send the package as an attachment. Your recipient opens it on their GearOne, and Secure Messages verifies your signature. Neither of you needs a new messaging account.</p>
+				</article>
 				<article class="app-card vault-card reveal" data-delay="1" id="vault" data-app="vault">
 					<svg class="card-icon" viewBox="0 0 48 48" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="2.3" stroke-linecap="round" stroke-linejoin="round">
 						<rect x="5" y="7" width="38" height="33" rx="4"/><rect x="10" y="12" width="28" height="23" rx="2"/>
@@ -210,6 +219,10 @@
 						</tbody>
 					</table>
 				</div>
+				<div class="security-copy reveal">
+					<h3>Secure Messages</h3>
+					<p>Secure Messages uses CNSA 2.0 algorithms in a FIPS 140-3 validated cryptographic module (certificate #5586).</p>
+				</div>
 			</div>
 		</section>
 
@@ -220,6 +233,7 @@
 				<details><summary>Does GearOne need the internet?<span>+</span></summary><p>No. GearOne runs its privacy tools on the device, including transcription, file conversion, and AI redaction. For the best privacy, turn off Wi-Fi while you redact. Go back online only to upload the redacted copy.</p></details>
 				<details><summary>How do I open GroundOS in Chrome or Firefox?<span>+</span></summary><p>Plug in GearOne. On a Mac, open <code>file:///Volumes/GroundGear/Chrome-Firefox-App.html</code> in your preferred browser. When prompted, select the GearOne USB device in Chrome or its serial port in Firefox.</p></details>
 				<details><summary>Can it restore any redacted document?<span>+</span></summary><p>No. GroundGear Redact can restore a file it previously redacted if the corresponding private mapping is still on the device. It does not reconstruct arbitrary third-party redactions.</p></details>
+				<details><summary>Can I read old messages if I replace my GearOne?<span>+</span></summary><p>Yes. Keep the encrypted email or attachment and restore your keys on the replacement GearOne. A gear backup includes your keys and contacts. The messages themselves stay wherever you saved or received them.</p></details>
 				<details><summary>What does Vault protect?<span>+</span></summary><p>Your password unlocks the encrypted originals stored on GearOne. Unplugging cuts the USB connection to the computer. Any copies you already saved on that computer remain exposed to malware there.</p></details>
 				<details><summary>Can I transcribe an interview offline?<span>+</span></summary><p>Yes. Record audio offline with Secure Recording and transcribe it on GearOne. You can review the transcript alongside the recording.</p></details>
 			</div>
