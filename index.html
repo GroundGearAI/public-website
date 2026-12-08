@@ -47,7 +47,7 @@
 		</section>
 
 		<section class="signal-bar" aria-label="GroundGear privacy principles">
-			<div><span>01</span> Processing stays local</div><div><span>02</span> NO CLOUD OR NETWORK DEPENDENCY</div><div><span>03</span> GearOne app or Chrome</div><div><span>04</span> Direct USB-C link</div>
+			<div><span>01</span> Processing stays local</div><div><span>02</span> NO CLOUD OR NETWORK DEPENDENCY</div><div><span>03</span> GearOne app, Chrome, or Firefox</div><div><span>04</span> Direct USB-C link</div>
 		</section>
 
 		<section class="section groundos-intro" id="introducing-groundos" aria-labelledby="groundos-intro-title">
@@ -136,7 +136,7 @@
 					<p class="eyebrow light"><span></span> Connect Over USB</p>
 					<h2>Plug in.<br>Open your workspace.</h2>
 				</div>
-				<div class="roadmap-copy"><p>Open the GearOne app, or open <code>ChromeWebApp.html</code> from the GroundGear drive in Chrome.</p><ul class="check-list"><li><span>✓</span>No cloud dependency</li><li><span>✓</span>No app installation required when using Chrome</li><li><span>✓</span>No Chrome extension required</li></ul></div>
+				<div class="roadmap-copy"><p>Open the GearOne app, or open <code>Chrome-Firefox-App.html</code> from the GroundGear drive in Chrome or Firefox. Chrome connects through WebUSB. Firefox 151 or later on desktop connects through Web Serial.</p><ul class="check-list"><li><span>✓</span>No cloud dependency</li><li><span>✓</span>No app installation required for browser access</li><li><span>✓</span>No browser extension required</li></ul></div>
 				<div class="workspace-window"><img class="workspace-screenshot" src="assets/gearos-workspace.png" width="2860" height="1492" loading="lazy" alt="GroundOS desktop with File Vault open over a Secure Sheets workbook and a redacted document in Secure Docs."></div>
 			</div>
 		</section>
@@ -170,7 +170,7 @@
 
 		<section class="section steps" id="how-it-works">
 			<div class="section-heading reveal"><p class="eyebrow"><span></span> Redaction Workflow</p><h2>Take a redacted copy online.</h2></div>
-			<ol class="step-grid"><li class="reveal"><span>01</span><div class="step-art chip-art"><i>Wi-Fi off</i></div><h3>Go offline</h3><p>Turn off Wi-Fi and unplug any network cable.</p></li><li class="reveal" data-delay="1"><span>02</span><div class="step-art browser-art"><i>ChromeWebApp.html</i></div><h3>Redact</h3><p>Plug in GearOne. Use the GearOne app or open ChromeWebApp.html in Chrome. Redact your file and save it to your desktop.</p></li><li class="reveal" data-delay="2"><span>03</span><div class="step-art chip-art"><i>↑ Upload redacted file</i></div><h3>Share</h3><p>Unplug GearOne. Turn Wi-Fi back on. Upload the redacted file to your AI.</p></li></ol>
+			<ol class="step-grid"><li class="reveal"><span>01</span><div class="step-art chip-art"><i>Wi-Fi off</i></div><h3>Go offline</h3><p>Turn off Wi-Fi and unplug any network cable.</p></li><li class="reveal" data-delay="1"><span>02</span><div class="step-art browser-art"><i>Chrome-Firefox-App.html</i></div><h3>Redact</h3><p>Plug in GearOne. Use the GearOne app or open Chrome-Firefox-App.html in Chrome or Firefox. Redact your file and save it to your desktop.</p></li><li class="reveal" data-delay="2"><span>03</span><div class="step-art chip-art"><i>↑ Upload redacted file</i></div><h3>Share</h3><p>Unplug GearOne. Turn Wi-Fi back on. Upload the redacted file to your AI.</p></li></ol>
 		</section>
 
 		<section class="section security" id="security-credentials" aria-labelledby="security-title">
@@ -217,7 +217,7 @@
 			<div class="faq-list reveal" data-delay="1">
 				<details id="laptop-virus" open><summary>What if I think my laptop has a virus?<span>+</span></summary><p>Unplug GearOne. Move to a clean computer. Plug GearOne back in, unlock your vault, and keep working. Once you unplug GearOne, malware on the first computer can no longer reach your vault.</p></details>
 				<details><summary>Does GearOne need the internet?<span>+</span></summary><p>No. GearOne runs its privacy tools on the device, including transcription, file conversion, and AI redaction. For the best privacy, turn off Wi-Fi while you redact. Go back online only to upload the redacted copy.</p></details>
-				<details><summary>How do I open GroundOS in Chrome?<span>+</span></summary><p>Plug in GearOne. On a Mac, open <code>file:///Volumes/GroundGear/ChromeWebApp.html</code> in Chrome and select your gear when prompted.</p></details>
+				<details><summary>How do I open GroundOS in Chrome or Firefox?<span>+</span></summary><p>Plug in GearOne. On a Mac, open <code>file:///Volumes/GroundGear/Chrome-Firefox-App.html</code> in your preferred browser. When prompted, select the GearOne USB device in Chrome or its serial port in Firefox.</p></details>
 				<details><summary>Can it restore any redacted document?<span>+</span></summary><p>No. GroundGear Redact can restore a file it previously redacted if the corresponding private mapping is still on the device. It does not reconstruct arbitrary third-party redactions.</p></details>
 				<details><summary>What does Vault protect?<span>+</span></summary><p>Your password unlocks the encrypted originals stored on GearOne. Unplugging cuts the USB connection to the computer. Any copies you already saved on that computer remain exposed to malware there.</p></details>
 				<details><summary>Can I transcribe an interview offline?<span>+</span></summary><p>Yes. Record audio offline with Secure Recording and transcribe it on GearOne. You can review the transcript alongside the recording.</p></details>
