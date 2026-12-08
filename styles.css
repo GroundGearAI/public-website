@@ -22,6 +22,7 @@
 html { scroll-behavior: smooth; }
 body { margin: 0; background: var(--paper); color: var(--ink); font: 16px/1.5 var(--body); -webkit-font-smoothing: antialiased; }
 a { color: inherit; }
+a[target="_blank"] { color: var(--accent-deep); }
 button { font: inherit; }
 .sr-only { position: absolute; width: 1px; height: 1px; padding: 0; margin: -1px; overflow: hidden; clip: rect(0,0,0,0); white-space: nowrap; border: 0; }
 .skip-link { position: fixed; top: 1rem; left: 1rem; z-index: 100; transform: translateY(-200%); background: var(--accent-deep); color: var(--white); padding: .7rem 1rem; font-weight: 800; }
@@ -191,7 +192,6 @@ h1 em,.closing h2 em { color: var(--accent); font-style: normal; }
 .security-table thead { background: var(--paper); }
 .security-table tbody tr:nth-child(even) { background: #f7f9fc; }
 .security-table td { color: var(--muted); }
-.security-table a { color: var(--accent-deep); }
 @media (max-width: 760px) {
 	.security-intro { grid-template-columns: minmax(0, 1fr); }
 	.security-lattice { max-height: 15rem; }
